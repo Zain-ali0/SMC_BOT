@@ -1,0 +1,24 @@
+
+======================================================================
+SILENT SNIPER SMC BOT - STARTING
+======================================================================
+[DEBUG] [SYSTEM]: MT5 already initialized.
+[INFO] [SYSTEM]: Connected to MT5 successfully.
+FIRST_START:2026-06-14 09:06:57
+======================================================================
+  BOT FIRST START: 2026-06-14 09:06:57 (broker time)
+  Pre-startup filter uses THIS time — not the current restart time.
+  To reset, delete history_log.txt and restart the bot.
+======================================================================
+[INFO] [SYSTEM]: [CTRL] Launching control thread...
+[DEBUG] [SYSTEM]: MT5 already initialized.
+[INFO] [XAUUSD.ecn]: [EXECUTION] Position Monitor Started for XAUUSD.ecn[INFO] [SYSTEM]: [EXECUTION] Position Monitoring Started | 1 symbols[INFO] [SYSTEM]: Connected to MT5 successfully.
+
+
+[INFO] [SYSTEM]: [CTRL] Starting for symbols: XAUUSD.ecn[INFO] [SYSTEM]: [EXECUTION] Order Execution Listener Started | Waiting for signals from Silent Sniper...
+
+[INFO] [XAUUSD.ecn]: [CTRL] Init StrategyManager for XAUUSD.ecn...
+[INFO] [XAUUSD.ecn]: [SM] Ready | XAUUSD.ecn | ZoneTF=15M | RR=1:2.0 | SL=FibLevel±25.0 | MinScore=2 | ZONE_MAX_USES=1 | StartupTime=2026-06-14 09:06:57 broker
+[INFO] [XAUUSD.ecn]: [CTRL] XAUUSD.ecn → 1 thread: Zone(15M) | [BiasFilter=OFF]
+[INFO] [SYSTEM]: [CTRL] All systems GO | 1 symbols | 1 threads | BiasFilter=OFF
+[INFO] [XAUUSD.ecn]: [CTRL][ZONE] Scanner started for XAUUSD.ecn | TF=15M | Poll=60s | Startup candle=2026-06-12 23:30:00 (FIX-STALE-1: no immediate scan)
